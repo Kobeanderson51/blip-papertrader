@@ -1,16 +1,3 @@
-{"t": "2026-11-26T00:22:50+00:00", "run": "2026-11-26T00:22:50+00:00", "seat": "Scout", "ticker": "WIF", "idea": "skip", "evidence": "liquidity $95,370 below $100,000", "next": "none"}
-{"t": "2026-11-26T00:22:50+00:00", "run": "2026-11-26T00:22:50+00:00", "seat": "Scout", "ticker": "MOODENG", "idea": "big mover", "evidence": "+16.7% in 24h, liquidity $1,859,779", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-26T00:22:50+00:00", "run": "2026-11-26T00:22:50+00:00", "seat": "Scout", "ticker": "VINE", "idea": "big mover", "evidence": "+16.7% in 24h, liquidity $1,483,230", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-26T00:22:50+00:00", "run": "2026-11-26T00:22:50+00:00", "seat": "Scout", "ticker": "TROLL", "idea": "big mover", "evidence": "+14.2% in 24h, liquidity $1,823,406", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-26T00:22:50+00:00", "run": "2026-11-26T00:22:50+00:00", "seat": "Scout", "ticker": "CHILLGUY", "idea": "big mover", "evidence": "+10.4% in 24h, liquidity $921,761", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-26T00:22:50+00:00", "run": "2026-11-26T00:22:50+00:00", "seat": "Scout", "ticker": "MIHAO", "idea": "big mover", "evidence": "-11.5% in 24h, liquidity $267,148", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-26T00:30:22+00:00", "run": "2026-11-26T00:30:22+00:00", "seat": "Scout", "ticker": "WIF", "idea": "skip", "evidence": "liquidity $95,399 below $100,000", "next": "none"}
-{"t": "2026-11-26T00:30:22+00:00", "run": "2026-11-26T00:30:22+00:00", "seat": "Scout", "ticker": "MOODENG", "idea": "big mover", "evidence": "+17.3% in 24h, liquidity $1,864,104", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-26T00:30:22+00:00", "run": "2026-11-26T00:30:22+00:00", "seat": "Scout", "ticker": "VINE", "idea": "big mover", "evidence": "+16.9% in 24h, liquidity $1,489,532", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-26T00:30:22+00:00", "run": "2026-11-26T00:30:22+00:00", "seat": "Scout", "ticker": "TROLL", "idea": "big mover", "evidence": "+15.6% in 24h, liquidity $1,842,128", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-26T00:30:22+00:00", "run": "2026-11-26T00:30:22+00:00", "seat": "Scout", "ticker": "CHILLGUY", "idea": "big mover", "evidence": "+10.4% in 24h, liquidity $926,992", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-26T00:30:22+00:00", "run": "2026-11-26T00:30:22+00:00", "seat": "Scout", "ticker": "MIHAO", "idea": "big mover", "evidence": "-10.8% in 24h, liquidity $267,798", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-26T00:45:17+00:00", "run": "2026-11-26T00:45:17+00:00", "seat": "Scout", "ticker": "WIF", "idea": "skip", "evidence": "liquidity $94,828 below $100,000", "next": "none"}
 {"t": "2026-11-26T00:45:17+00:00", "run": "2026-11-26T00:45:17+00:00", "seat": "Scout", "ticker": "MOODENG", "idea": "big mover", "evidence": "+17.4% in 24h, liquidity $1,865,048", "next": "Chartist: check for a dip setup"}
 {"t": "2026-11-26T00:45:17+00:00", "run": "2026-11-26T00:45:17+00:00", "seat": "Scout", "ticker": "VINE", "idea": "big mover", "evidence": "+15.8% in 24h, liquidity $1,475,514", "next": "Chartist: check for a dip setup"}
 {"t": "2026-11-26T00:45:17+00:00", "run": "2026-11-26T00:45:17+00:00", "seat": "Scout", "ticker": "TROLL", "idea": "big mover", "evidence": "+15.4% in 24h, liquidity $1,838,736", "next": "Chartist: check for a dip setup"}
@@ -1498,3 +1485,16 @@
 {"t": "2026-11-29T11:45:18+00:00", "run": "2026-11-29T11:45:18+00:00", "seat": "Chartist", "ticker": "ALCH", "idea": "watch", "evidence": "RSI 30, needs to cross below 20", "next": "keep watching"}
 {"t": "2026-11-29T11:45:18+00:00", "run": "2026-11-29T11:45:18+00:00", "seat": "Chartist", "ticker": "BP", "idea": "watch", "evidence": "RSI 29, needs to cross below 20", "next": "keep watching"}
 {"t": "2026-11-29T11:45:18+00:00", "run": "2026-11-29T11:45:18+00:00", "seat": "Chartist", "ticker": "CARDS", "idea": "watch", "evidence": "RSI 29, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Scout", "ticker": "WIF", "idea": "skip", "evidence": "liquidity $96,185 below $100,000", "next": "none"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Chartist", "ticker": "BONK", "idea": "watch", "evidence": "RSI 25, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Chartist", "ticker": "FARTCOIN", "idea": "watch", "evidence": "RSI 27, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Chartist", "ticker": "PENGU", "idea": "watch", "evidence": "RSI 29, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Chartist", "ticker": "MEW", "idea": "watch", "evidence": "RSI 29, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Chartist", "ticker": "BOME", "idea": "watch", "evidence": "RSI 21, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Chartist", "ticker": "USELESS", "idea": "watch", "evidence": "RSI 24, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Chartist", "ticker": "PIPPIN", "idea": "watch", "evidence": "RSI 27, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Chartist", "ticker": "JELLYJELLY", "idea": "watch", "evidence": "RSI 24, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Chartist", "ticker": "CHILLGUY", "idea": "watch", "evidence": "RSI 26, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Chartist", "ticker": "ALCH", "idea": "watch", "evidence": "RSI 30, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Chartist", "ticker": "BP", "idea": "watch", "evidence": "RSI 29, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-11-29T12:00:24+00:00", "run": "2026-11-29T12:00:24+00:00", "seat": "Chartist", "ticker": "CARDS", "idea": "watch", "evidence": "RSI 29, needs to cross below 20", "next": "keep watching"}

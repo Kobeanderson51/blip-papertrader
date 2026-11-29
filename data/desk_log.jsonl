@@ -1,6 +1,3 @@
-{"t": "2026-11-26T07:23:04+00:00", "run": "2026-11-26T07:23:04+00:00", "seat": "Scout", "ticker": "CLAUDIA", "idea": "big mover", "evidence": "+13.4% in 24h, liquidity $432,477", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-26T07:30:26+00:00", "run": "2026-11-26T07:30:26+00:00", "seat": "Scout", "ticker": "WIF", "idea": "skip", "evidence": "liquidity $96,751 below $100,000", "next": "none"}
-{"t": "2026-11-26T07:30:26+00:00", "run": "2026-11-26T07:30:26+00:00", "seat": "Scout", "ticker": "MOODENG", "idea": "big mover", "evidence": "+11.3% in 24h, liquidity $1,892,152", "next": "Chartist: check for a dip setup"}
 {"t": "2026-11-26T07:30:26+00:00", "run": "2026-11-26T07:30:26+00:00", "seat": "Scout", "ticker": "TROLL", "idea": "big mover", "evidence": "+17.7% in 24h, liquidity $1,877,871", "next": "Chartist: check for a dip setup"}
 {"t": "2026-11-26T07:30:26+00:00", "run": "2026-11-26T07:30:26+00:00", "seat": "Scout", "ticker": "CLAUDIA", "idea": "big mover", "evidence": "+15.7% in 24h, liquidity $433,999", "next": "Chartist: check for a dip setup"}
 {"t": "2026-11-26T07:45:25+00:00", "run": "2026-11-26T07:45:25+00:00", "seat": "Scout", "ticker": "WIF", "idea": "skip", "evidence": "liquidity $97,180 below $100,000", "next": "none"}
@@ -1498,3 +1495,6 @@
 {"t": "2026-11-29T22:22:35+00:00", "run": "2026-11-29T22:22:35+00:00", "seat": "Scout", "ticker": "TROLL", "idea": "big mover", "evidence": "+10.9% in 24h, liquidity $1,887,699", "next": "Chartist: check for a dip setup"}
 {"t": "2026-11-29T22:22:35+00:00", "run": "2026-11-29T22:22:35+00:00", "seat": "Scout", "ticker": "CLAUDIA", "idea": "big mover", "evidence": "+21.4% in 24h, liquidity $415,983", "next": "Chartist: check for a dip setup"}
 {"t": "2026-11-29T22:22:35+00:00", "run": "2026-11-29T22:22:35+00:00", "seat": "Scout", "ticker": "MIHAO", "idea": "big mover", "evidence": "-14.4% in 24h, liquidity $294,219", "next": "Chartist: check for a dip setup"}
+{"t": "2026-11-29T22:30:27+00:00", "run": "2026-11-29T22:30:27+00:00", "seat": "Scout", "ticker": "SWARMS", "idea": "big mover", "evidence": "+10.0% in 24h, liquidity $1,086,067", "next": "Chartist: check for a dip setup"}
+{"t": "2026-11-29T22:30:27+00:00", "run": "2026-11-29T22:30:27+00:00", "seat": "Scout", "ticker": "CLAUDIA", "idea": "big mover", "evidence": "+22.3% in 24h, liquidity $417,424", "next": "Chartist: check for a dip setup"}
+{"t": "2026-11-29T22:30:27+00:00", "run": "2026-11-29T22:30:27+00:00", "seat": "Scout", "ticker": "MIHAO", "idea": "big mover", "evidence": "-17.6% in 24h, liquidity $291,723", "next": "Chartist: check for a dip setup"}

@@ -22,3 +22,4 @@
 {"t": "2026-11-25T19:23:04+00:00", "mode": "paper", "side": "sell", "symbol": "STONK", "reason": "rsi_recovered", "usd": 8.7297, "market_price": 0.03052, "fill_price": 0.030428439999999998, "fees_usd": 0.032, "pnl_usd": 0.5665}
 {"t": "2026-11-25T20:23:04+00:00", "mode": "paper", "side": "sell", "symbol": "ZEREBRO", "reason": "rsi_recovered", "usd": 8.6806, "market_price": 0.01956, "fill_price": 0.019501320000000003, "fees_usd": 0.0318, "pnl_usd": 0.5216}
 {"t": "2026-11-25T22:23:41+00:00", "mode": "paper", "side": "sell", "symbol": "CARDS", "reason": "rsi_recovered", "usd": 8.5419, "market_price": 0.1578, "fill_price": 0.15732659999999998, "fees_usd": 0.0315, "pnl_usd": 0.4606}
+{"t": "2026-11-30T14:22:52+00:00", "mode": "paper", "side": "buy", "symbol": "ACT", "usd": 8.4171, "market_price": 0.007769, "fill_price": 0.007792306999999999, "fees_usd": 0.031}

@@ -106,11 +106,6 @@
   }
  },
  "rejected_recent": {
-  "Ao7cZMwewQkqAHU2n3UKfT7zqdruWk1epBbm86RRetZi": {
-   "symbol": "KAI",
-   "why": "liquidity $0k, only 1 days old, market cap $0.02M",
-   "t": "2026-11-29T18:45:19+00:00"
-  },
   "9W2VdyRegVNmFEpQrekjFCqPAcJaVpE1d8pmcGatp5zq": {
    "symbol": "GTAVI",
    "why": "liquidity $0k, only 1 days old, market cap $0.04M",
@@ -253,158 +248,163 @@
   },
   "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": {
    "symbol": "XRP1000",
-   "why": "liquidity $32k, only 2 days old, market cap $0.20M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "why": "liquidity $33k, only 2 days old, market cap $0.21M",
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": {
    "symbol": "JIMMY",
    "why": "liquidity $69k, only 7 days old, market cap $0.50M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": {
    "symbol": "PUMPCHAN",
    "why": "only 5 days old",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": {
    "symbol": "FORTNITE2",
-   "why": "liquidity $46k, only 2 days old, market cap $0.29M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "why": "liquidity $47k, only 2 days old, market cap $0.31M",
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
    "symbol": "STEADY",
-   "why": "liquidity $116k, only 3 days old, market cap $0.66M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "why": "liquidity $115k, only 3 days old, market cap $0.65M",
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "So11111111111111111111111111111111111111112": {
    "symbol": "SOL",
    "why": "market cap $0.00M, not a meme coin",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": {
    "symbol": "FIONA",
-   "why": "liquidity $82k, only 11 days old, market cap $0.51M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "why": "liquidity $83k, only 11 days old, market cap $0.51M",
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump": {
    "symbol": "SPLIT",
-   "why": "liquidity $18k, only 3 days old, market cap $0.04M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "why": "liquidity $18k, volume $99k, only 3 days old, market cap $0.04M",
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "6xZ3zNozJfvkpjmzwyPwekZFbbzsMVxryHhyUevoeJPH": {
    "symbol": "XTEN",
    "why": "liquidity $0k, only 2 days old, market cap $0.00M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": {
    "symbol": "WOJAK",
-   "why": "market cap $1.23M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "why": "market cap $1.24M",
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "GtFk3sLt1VrbR2PbiFQ1ink5KzReXZ1cKZD6WYBAaDyo": {
    "symbol": "ANI",
    "why": "liquidity $0k, only 1 days old, market cap $0.02M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "ZeKpt3PBnfBixyEWRpq8bxYibYsa3tPP8iFo459X9sf": {
    "symbol": "JENSEN",
    "why": "liquidity $0k, only 1 days old, market cap $0.60M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "6KQo5nDqgvwM5qqwce2XBAxvaw6duWewyrF7YHeCqjd9": {
    "symbol": "NINE",
    "why": "liquidity $0k, only 1 days old, market cap $0.03M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "4VcrBmxZRYkWgKiaBXb3DwzLRoGsyh4iBdBcipWjpSEs": {
    "symbol": "AVREN",
    "why": "liquidity $0k, only 1 days old, volume far above market cap (likely wash trading or bad data)",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "4KjMCUV1k8DzbRZHwZQcHMTAFPqGLHhm5SAS9PGiNsbe": {
    "symbol": "FORTNITE2",
    "why": "liquidity $0k, only 1 days old, market cap $0.02M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "EtQamFHtwcmG8QYdnEA3xPHxNA5TMxPg8kCxdNHB9r8E": {
    "symbol": "STEADY",
    "why": "liquidity $0k, only 1 days old, market cap $0.05M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "AgWf8zk1yJodszebyb4kbCA7vCz8sdAoiXETJyYJHvtN": {
    "symbol": "ZOTH",
    "why": "liquidity $0k, volume $0k, only 1 days old, market cap $0.00M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "2eJb2FMdf65j5dfwhkqdwNzWzZLJmJCxzCX3mXE94zbU": {
    "symbol": "SPUD",
    "why": "liquidity $0k, only 1 days old, market cap $0.02M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": {
    "symbol": "SOLBRO",
    "why": "liquidity $23k, only 1 days old, market cap $0.09M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "GinhtxEPCDaP8KEjWPhZ5KVngA2sKPwYz6JsGfjQBiCo": {
    "symbol": "JINGWA",
    "why": "liquidity $0k, only 1 days old, market cap $0.03M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "2fQ7TSYQ3HoRzQkyV5yVNQWLjARqtkH5fsqtfFNa6G6m": {
    "symbol": "XTEN",
    "why": "liquidity $0k, volume $0k, only 1 days old, market cap $0.00M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": {
    "symbol": "BULLY",
-   "why": "liquidity $44k, only 1 days old, market cap $0.35M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "why": "liquidity $47k, only 1 days old, market cap $0.39M",
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": {
    "symbol": "GROKTIMUS",
-   "why": "liquidity $95k, only 1 days old, market cap $1.64M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "why": "liquidity $93k, only 1 days old, market cap $1.55M",
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "2dMrSegJwz1cuUdL54QZUaisoqqyPWfRop6yeWzykFJD": {
    "symbol": "JINGWA",
    "why": "liquidity $0k, only 0 days old",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "CiCcsXzzJXNrtFauQeWpJ5XfrZoD6XaKC5Rq4b3JDaJp": {
    "symbol": "AVREN",
    "why": "liquidity $0k, only 0 days old, market cap $0.03M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU": {
    "symbol": "FIGHT",
-   "why": "liquidity $159k",
-   "t": "2026-11-30T15:15:24+00:00"
+   "why": "liquidity $160k",
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "RjX9B4fsxJWtbJEgxqKtkHW6PDUwMAUHjhrVXbZMszm": {
    "symbol": "ABR",
-   "why": "liquidity $183k, only 0 days old, market cap $0.22M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "why": "liquidity $105k, only 0 days old, market cap $0.03M",
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "2vBypC7T7MdCoSMAM46fPBHq4NaehE6N4MeXHyocAL2j": {
    "symbol": "MITO",
    "why": "liquidity $0k, only 0 days old, market cap $0.03M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "Ai3DDMz3Jdft9dn9Mh81RzfJGw8oKT9u9UDhYTPDZqjh": {
    "symbol": "GTA 6 COIN",
    "why": "liquidity $0k, only 0 days old, market cap $0.04M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": {
    "symbol": "RIKU",
-   "why": "liquidity $23k, only 0 days old, market cap $0.11M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "why": "liquidity $19k, only 0 days old, market cap $0.08M",
+   "t": "2026-11-30T15:30:21+00:00"
   },
   "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": {
    "symbol": "DUCK",
-   "why": "liquidity $27k, only 0 days old, market cap $0.13M",
-   "t": "2026-11-30T15:15:24+00:00"
+   "why": "liquidity $26k, only 0 days old, market cap $0.11M",
+   "t": "2026-11-30T15:30:21+00:00"
+  },
+  "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump": {
+   "symbol": "NPC",
+   "why": "liquidity $17k, only 0 days old, market cap $0.06M",
+   "t": "2026-11-30T15:30:21+00:00"
   }
  },
  "last_prune_day": "2026-11-30"

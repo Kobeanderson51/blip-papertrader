@@ -685,3 +685,4 @@
 {"t": "2026-11-30T03:15:54+00:00", "event": "candles_error", "symbol": "PENGU", "error": "<HTTPError 429: 'Too Many Requests'>"}
 {"t": "2026-11-30T03:30:57+00:00", "event": "candles_error", "symbol": "JELLYJELLY", "error": "<HTTPError 429: 'Too Many Requests'>"}
 {"t": "2026-11-30T04:15:54+00:00", "event": "candles_error", "symbol": "PENGU", "error": "<HTTPError 429: 'Too Many Requests'>"}
+{"t": "2026-11-30T05:15:56+00:00", "event": "candles_error", "symbol": "POPCAT", "error": "<HTTPError 429: 'Too Many Requests'>"}

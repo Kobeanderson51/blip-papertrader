@@ -1,12 +1,3 @@
-{"t": "2026-11-28T20:31:04+00:00", "run": "2026-11-28T20:31:04+00:00", "seat": "Scout", "ticker": "TRUMP", "idea": "skip", "evidence": "liquidity $98,896 below $100,000", "next": "none"}
-{"t": "2026-11-28T20:31:04+00:00", "run": "2026-11-28T20:31:04+00:00", "seat": "Scout", "ticker": "MELANIA", "idea": "big mover", "evidence": "-14.8% in 24h, liquidity $6,587,258", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-28T20:31:04+00:00", "run": "2026-11-28T20:31:04+00:00", "seat": "Scout", "ticker": "CLAUDIA", "idea": "big mover", "evidence": "-13.1% in 24h, liquidity $371,321", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-28T20:31:04+00:00", "run": "2026-11-28T20:31:04+00:00", "seat": "Chartist", "ticker": "SWARMS", "idea": "watch", "evidence": "RSI 25, needs to cross below 20", "next": "keep watching"}
-{"t": "2026-11-28T20:31:04+00:00", "run": "2026-11-28T20:31:04+00:00", "seat": "Chartist", "ticker": "ALCH", "idea": "watch", "evidence": "RSI 28, needs to cross below 20", "next": "keep watching"}
-{"t": "2026-11-28T20:45:27+00:00", "run": "2026-11-28T20:45:27+00:00", "seat": "Scout", "ticker": "WIF", "idea": "skip", "evidence": "liquidity $98,683 below $100,000", "next": "none"}
-{"t": "2026-11-28T20:45:27+00:00", "run": "2026-11-28T20:45:27+00:00", "seat": "Scout", "ticker": "TRUMP", "idea": "skip", "evidence": "liquidity $98,884 below $100,000", "next": "none"}
-{"t": "2026-11-28T20:45:27+00:00", "run": "2026-11-28T20:45:27+00:00", "seat": "Scout", "ticker": "MELANIA", "idea": "big mover", "evidence": "-12.1% in 24h, liquidity $6,587,258", "next": "Chartist: check for a dip setup"}
-{"t": "2026-11-28T20:45:27+00:00", "run": "2026-11-28T20:45:27+00:00", "seat": "Scout", "ticker": "CLAUDIA", "idea": "big mover", "evidence": "-14.2% in 24h, liquidity $370,009", "next": "Chartist: check for a dip setup"}
 {"t": "2026-11-28T20:45:27+00:00", "run": "2026-11-28T20:45:27+00:00", "seat": "Chartist", "ticker": "SWARMS", "idea": "watch", "evidence": "RSI 25, needs to cross below 20", "next": "keep watching"}
 {"t": "2026-11-28T20:45:27+00:00", "run": "2026-11-28T20:45:27+00:00", "seat": "Chartist", "ticker": "ALCH", "idea": "watch", "evidence": "RSI 28, needs to cross below 20", "next": "keep watching"}
 {"t": "2026-11-28T21:00:22+00:00", "run": "2026-11-28T21:00:22+00:00", "seat": "Scout", "ticker": "WIF", "idea": "skip", "evidence": "liquidity $98,730 below $100,000", "next": "none"}
@@ -1498,3 +1489,12 @@
 {"t": "2026-12-01T14:00:26+00:00", "run": "2026-12-01T14:00:26+00:00", "seat": "Scout", "ticker": "NEET", "idea": "big mover", "evidence": "+18.9% in 24h, liquidity $1,313,558", "next": "Chartist: check for a dip setup"}
 {"t": "2026-12-01T14:00:26+00:00", "run": "2026-12-01T14:00:26+00:00", "seat": "Scout", "ticker": "JOB", "idea": "big mover", "evidence": "+63.1% in 24h, liquidity $208,543", "next": "Chartist: check for a dip setup"}
 {"t": "2026-12-01T14:00:26+00:00", "run": "2026-12-01T14:00:26+00:00", "seat": "Chartist", "ticker": "ACT", "idea": "watch", "evidence": "RSI 27, needs to cross below 20", "next": "keep watching"}
+{"t": "2026-12-01T14:23:05+00:00", "run": "2026-12-01T14:23:05+00:00", "seat": "Scout", "ticker": "TRUMP", "idea": "big mover", "evidence": "+20.8% in 24h, liquidity $3,663,536", "next": "Chartist: check for a dip setup"}
+{"t": "2026-12-01T14:23:05+00:00", "run": "2026-12-01T14:23:05+00:00", "seat": "Scout", "ticker": "USELESS", "idea": "big mover", "evidence": "+22.0% in 24h, liquidity $2,706,075", "next": "Chartist: check for a dip setup"}
+{"t": "2026-12-01T14:23:05+00:00", "run": "2026-12-01T14:23:05+00:00", "seat": "Scout", "ticker": "MELANIA", "idea": "big mover", "evidence": "+10.5% in 24h, liquidity $7,497,202", "next": "Chartist: check for a dip setup"}
+{"t": "2026-12-01T14:23:05+00:00", "run": "2026-12-01T14:23:05+00:00", "seat": "Scout", "ticker": "ALCH", "idea": "big mover", "evidence": "+10.0% in 24h, liquidity $2,145,246", "next": "Chartist: check for a dip setup"}
+{"t": "2026-12-01T14:23:05+00:00", "run": "2026-12-01T14:23:05+00:00", "seat": "Scout", "ticker": "ACT", "idea": "big mover", "evidence": "-11.2% in 24h, liquidity $1,011,178", "next": "Chartist: check for a dip setup"}
+{"t": "2026-12-01T14:23:05+00:00", "run": "2026-12-01T14:23:05+00:00", "seat": "Scout", "ticker": "STONK", "idea": "big mover", "evidence": "+14.4% in 24h, liquidity $894,840", "next": "Chartist: check for a dip setup"}
+{"t": "2026-12-01T14:23:05+00:00", "run": "2026-12-01T14:23:05+00:00", "seat": "Scout", "ticker": "NEET", "idea": "big mover", "evidence": "+19.5% in 24h, liquidity $1,311,235", "next": "Chartist: check for a dip setup"}
+{"t": "2026-12-01T14:23:05+00:00", "run": "2026-12-01T14:23:05+00:00", "seat": "Scout", "ticker": "JOB", "idea": "big mover", "evidence": "+67.3% in 24h, liquidity $211,384", "next": "Chartist: check for a dip setup"}
+{"t": "2026-12-01T14:23:05+00:00", "run": "2026-12-01T14:23:05+00:00", "seat": "Chartist", "ticker": "ACT", "idea": "watch", "evidence": "RSI 26, needs to cross below 20", "next": "keep watching"}

@@ -722,3 +722,6 @@
 {"t": "2026-12-01T14:16:00+00:00", "event": "candles_error", "symbol": "PENGU", "error": "<HTTPError 429: 'Too Many Requests'>"}
 {"t": "2026-12-01T16:15:58+00:00", "event": "candles_error", "symbol": "PENGU", "error": "<HTTPError 429: 'Too Many Requests'>"}
 {"t": "2026-12-01T17:15:57+00:00", "event": "candles_error", "symbol": "PENGU", "error": "<HTTPError 429: 'Too Many Requests'>"}
+{"t": "2026-12-01T18:17:51+00:00", "event": "candles_error", "symbol": "GOAT", "error": "<HTTPError 429: 'Too Many Requests'>"}
+{"t": "2026-12-01T18:18:44+00:00", "event": "candles_error", "symbol": "ZEREBRO", "error": "<HTTPError 429: 'Too Many Requests'>"}
+{"t": "2026-12-01T18:19:14+00:00", "event": "candles_error", "symbol": "SPX", "error": "<HTTPError 429: 'Too Many Requests'>"}

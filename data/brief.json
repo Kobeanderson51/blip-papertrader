@@ -1,23 +1,23 @@
 {
- "date": "2026-11-30",
- "equity_usd": 50.5,
- "change_pct": 1.0,
+ "date": "2026-12-01",
+ "equity_usd": 49.7,
+ "change_pct": -0.61,
  "pipeline_24h": {
-  "setups": 0,
-  "plans": 0,
-  "approved": 0,
+  "setups": 1,
+  "plans": 1,
+  "approved": 1,
   "rejected": 0,
-  "bought": 0
+  "bought": 1
  },
- "closed_24h": 0,
- "pnl_24h": 0,
+ "closed_24h": 1,
+ "pnl_24h": -0.81,
  "open_positions": [],
  "watching": [
-  "PIPPIN",
-  "TRUMP",
-  "PIPPIN",
-  "TRUMP",
-  "PIPPIN"
+  "ACT",
+  "ACT",
+  "ACT",
+  "ACT",
+  "ACT"
  ],
  "rejections": []
 }

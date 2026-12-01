@@ -725,3 +725,4 @@
 {"t": "2026-12-01T18:17:51+00:00", "event": "candles_error", "symbol": "GOAT", "error": "<HTTPError 429: 'Too Many Requests'>"}
 {"t": "2026-12-01T18:18:44+00:00", "event": "candles_error", "symbol": "ZEREBRO", "error": "<HTTPError 429: 'Too Many Requests'>"}
 {"t": "2026-12-01T18:19:14+00:00", "event": "candles_error", "symbol": "SPX", "error": "<HTTPError 429: 'Too Many Requests'>"}
+{"t": "2026-12-01T18:30:59+00:00", "event": "candles_error", "symbol": "MELANIA", "error": "<HTTPError 429: 'Too Many Requests'>"}

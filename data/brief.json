@@ -1,23 +1,23 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "equity_usd": 49.7,
  "change_pct": -0.61,
  "pipeline_24h": {
-  "setups": 1,
-  "plans": 1,
-  "approved": 1,
+  "setups": 0,
+  "plans": 0,
+  "approved": 0,
   "rejected": 0,
-  "bought": 1
+  "bought": 0
  },
- "closed_24h": 1,
- "pnl_24h": -0.81,
+ "closed_24h": 0,
+ "pnl_24h": 0,
  "open_positions": [],
  "watching": [
   "ACT",
-  "ACT",
-  "ACT",
-  "ACT",
-  "ACT"
+  "TROLL",
+  "TROLL",
+  "TROLL",
+  "TROLL"
  ],
  "rejections": []
 }

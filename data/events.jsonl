@@ -748,3 +748,4 @@
 {"t": "2026-12-02T11:15:56+00:00", "event": "candles_error", "symbol": "PENGU", "error": "<HTTPError 429: 'Too Many Requests'>"}
 {"t": "2026-12-02T11:19:45+00:00", "event": "candles_error", "symbol": "SWARMS", "error": "TimeoutError('The read operation timed out')"}
 {"t": "2026-12-02T12:15:57+00:00", "event": "candles_error", "symbol": "PENGU", "error": "<HTTPError 429: 'Too Many Requests'>"}
+{"t": "2026-12-02T13:15:58+00:00", "event": "candles_error", "symbol": "PENGU", "error": "<HTTPError 429: 'Too Many Requests'>"}

@@ -244,11 +244,6 @@
    "why": "liquidity $0k, only 1 days old, market cap $0.00M",
    "t": "2026-12-02T10:30:22+00:00"
   },
-  "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": {
-   "symbol": "JIMMY",
-   "why": "liquidity $48k, only 9 days old, market cap $0.22M",
-   "t": "2026-12-02T11:00:24+00:00"
-  },
   "CLPL3GNZSBiiZ826DBGifoMHwCxpnGkEeqieKssYiPh4": {
    "symbol": "BUFFETT",
    "why": "liquidity $0k, only 0 days old, market cap $0.02M",
@@ -289,135 +284,140 @@
    "why": "liquidity $0k, only 1 days old, market cap $0.02M",
    "t": "2026-12-02T14:00:13+00:00"
   },
-  "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump": {
-   "symbol": "BUFFETTCOIN",
-   "why": "liquidity $10k, only 1 days old, market cap $0.01M",
-   "t": "2026-12-02T14:15:20+00:00"
-  },
-  "4JpJXwDzJFT9vonw3jBPQ5u7YNUPHnqsveq2BrziWA3x": {
-   "symbol": "MON",
-   "why": "liquidity $0k, only 0 days old, market cap $0.05M",
-   "t": "2026-12-02T15:00:27+00:00"
-  },
-  "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": {
-   "symbol": "BRK.BX",
-   "why": "liquidity $74k, not a meme coin",
-   "t": "2026-12-02T15:00:27+00:00"
-  },
-  "So11111111111111111111111111111111111111112": {
-   "symbol": "SOL",
-   "why": "market cap $0.00M, not a meme coin",
-   "t": "2026-12-02T15:00:27+00:00"
-  },
-  "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": {
-   "symbol": "INFINITE",
-   "why": "liquidity $31k, only 2 days old, market cap $0.11M",
-   "t": "2026-12-02T15:00:27+00:00"
-  },
-  "3MonsYjUzqaqVPjL64qYQtdn1KHuTLtynvHJMeD5dVwu": {
-   "symbol": "EMBER",
-   "why": "liquidity $0k, only 1 days old, market cap $0.03M",
-   "t": "2026-12-02T15:00:27+00:00"
-  },
-  "3MXns4F3j36bn3LJ8jXUC51dQgCGtbZ9r3RWp7PYAkrk": {
-   "symbol": "KAI",
-   "why": "liquidity $0k, only 1 days old, market cap $0.02M",
-   "t": "2026-12-02T15:00:27+00:00"
-  },
-  "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
-   "symbol": "USDT",
-   "why": "liquidity $100k, volume $40k, only 1 days old, not a meme coin",
-   "t": "2026-12-02T15:00:27+00:00"
-  },
-  "G2q5nM1gmYepWBm9hMU1zaoaqYW6zhDNgMdhTWM2yhU4": {
-   "symbol": "GROK AI",
-   "why": "liquidity $0k, only 1 days old, market cap $0.00M",
-   "t": "2026-12-02T15:00:27+00:00"
-  },
-  "B2r8AkL99xnEDhyEQQfvjpcVvuvqDmJz2fvjkbTqFpYk": {
-   "symbol": "HOOD",
-   "why": "liquidity $0k, only 1 days old, market cap $0.04M",
-   "t": "2026-12-02T15:00:27+00:00"
-  },
-  "CcpW9RbCepzmtH7bE9Ra2hz2EiMDnnYcgg9nmm8u2Sgd": {
-   "symbol": "FLASET",
-   "why": "liquidity $0k, only 1 days old, market cap $0.02M",
-   "t": "2026-12-02T15:00:27+00:00"
-  },
-  "Hk4oEyDLMYNnJNvpNEiEtYzxWXKEuadUUVpEPLjzfPEn": {
-   "symbol": "BUFFET",
-   "why": "liquidity $0k, only 0 days old, market cap $0.00M",
-   "t": "2026-12-02T15:00:27+00:00"
-  },
   "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": {
    "symbol": "BAG",
    "why": "liquidity $16k, only 1 days old, market cap $0.05M",
    "t": "2026-12-02T15:00:27+00:00"
   },
+  "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": {
+   "symbol": "JIMMY",
+   "why": "liquidity $44k, only 9 days old, market cap $0.20M",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
+  "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump": {
+   "symbol": "BUFFETTCOIN",
+   "why": "liquidity $10k, only 1 days old, market cap $0.01M",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
+  "4JpJXwDzJFT9vonw3jBPQ5u7YNUPHnqsveq2BrziWA3x": {
+   "symbol": "MON",
+   "why": "liquidity $0k, only 0 days old, market cap $0.05M",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
+  "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": {
+   "symbol": "BRK.BX",
+   "why": "liquidity $74k, not a meme coin",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
+  "So11111111111111111111111111111111111111112": {
+   "symbol": "SOL",
+   "why": "market cap $0.00M, not a meme coin",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
+  "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": {
+   "symbol": "INFINITE",
+   "why": "liquidity $31k, only 2 days old, market cap $0.12M",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
+  "3MonsYjUzqaqVPjL64qYQtdn1KHuTLtynvHJMeD5dVwu": {
+   "symbol": "EMBER",
+   "why": "liquidity $0k, only 1 days old, market cap $0.03M",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
+  "3MXns4F3j36bn3LJ8jXUC51dQgCGtbZ9r3RWp7PYAkrk": {
+   "symbol": "KAI",
+   "why": "liquidity $0k, only 1 days old, market cap $0.02M",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
+  "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
+   "symbol": "USDT",
+   "why": "liquidity $100k, volume $40k, only 1 days old, not a meme coin",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
+  "G2q5nM1gmYepWBm9hMU1zaoaqYW6zhDNgMdhTWM2yhU4": {
+   "symbol": "GROK AI",
+   "why": "liquidity $0k, only 1 days old, market cap $0.00M",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
+  "B2r8AkL99xnEDhyEQQfvjpcVvuvqDmJz2fvjkbTqFpYk": {
+   "symbol": "HOOD",
+   "why": "liquidity $0k, only 1 days old, market cap $0.04M",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
+  "CcpW9RbCepzmtH7bE9Ra2hz2EiMDnnYcgg9nmm8u2Sgd": {
+   "symbol": "FLASET",
+   "why": "liquidity $0k, only 1 days old, market cap $0.02M",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
+  "Hk4oEyDLMYNnJNvpNEiEtYzxWXKEuadUUVpEPLjzfPEn": {
+   "symbol": "BUFFET",
+   "why": "liquidity $0k, only 0 days old, market cap $0.00M",
+   "t": "2026-12-02T15:15:23+00:00"
+  },
   "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": {
    "symbol": "DELIA",
-   "why": "liquidity $29k, only 2 days old, market cap $0.14M",
-   "t": "2026-12-02T15:00:27+00:00"
+   "why": "liquidity $27k, only 2 days old, market cap $0.12M",
+   "t": "2026-12-02T15:15:23+00:00"
   },
   "7P6SkGbkP4BQrvUPJDHu6RHKaZnKhx5W5Zet8c8txBcg": {
    "symbol": "BUFFETTCOI",
    "why": "liquidity $0k, only 1 days old, market cap $0.05M",
-   "t": "2026-12-02T15:00:27+00:00"
+   "t": "2026-12-02T15:15:23+00:00"
   },
   "8XkW9md7tHofugCeePme3aqd2EbqcteXWx3fdHotFZsz": {
    "symbol": "CYBERCAB",
    "why": "liquidity $0k, only 0 days old, market cap $0.02M",
-   "t": "2026-12-02T15:00:27+00:00"
+   "t": "2026-12-02T15:15:23+00:00"
   },
   "G5wowzLH7L1T8sJsFKViwi6T3Z9wz3WomGRQrAYyqg67": {
    "symbol": "BUFFETT",
    "why": "liquidity $0k, only 0 days old, market cap $0.00M",
-   "t": "2026-12-02T15:00:27+00:00"
+   "t": "2026-12-02T15:15:23+00:00"
   },
   "nDdQ9fE8Hh5MYq6qPUvBxnrrKGytJvXbhh8QeyHUE2g": {
    "symbol": "AMAZON",
    "why": "liquidity $0k, only 0 days old, market cap $0.02M",
-   "t": "2026-12-02T15:00:27+00:00"
+   "t": "2026-12-02T15:15:23+00:00"
   },
   "3bC44EJvQEVbUEjDsyHVUD2sdpRk5Gtg9zwpPXjaYCYV": {
    "symbol": "TED",
    "why": "liquidity $0k, only 0 days old, market cap $0.03M",
-   "t": "2026-12-02T15:00:27+00:00"
+   "t": "2026-12-02T15:15:23+00:00"
   },
   "DbUonbD4X4NqgD2F54wFe1SoEz1TZMNEnMjgS8Ej7mpQ": {
    "symbol": "JELLYKIT",
    "why": "liquidity $0k, only 0 days old, market cap $0.02M",
-   "t": "2026-12-02T15:00:27+00:00"
+   "t": "2026-12-02T15:15:23+00:00"
   },
   "GQwZUDd4cdXaGXsxMN1YDBc9BqCE7sEKxhDXBQM8Wpia": {
    "symbol": "\u5df4\u83f2\u7279",
    "why": "liquidity $0k, volume $0k, only 0 days old, market cap $0.00M",
-   "t": "2026-12-02T15:00:27+00:00"
+   "t": "2026-12-02T15:15:23+00:00"
   },
   "F7iieKzc1hrxFFyEki3FMHKZTvRtxeL6LVpks9L9EbU8": {
    "symbol": "CYBERCAB",
    "why": "liquidity $0k, only 0 days old, market cap $0.02M",
-   "t": "2026-12-02T15:00:27+00:00"
+   "t": "2026-12-02T15:15:23+00:00"
   },
   "8XyDEmKfNedwRTkNCeZcmskKqoMh577s9z32n55r6V5w": {
    "symbol": "MQX",
    "why": "liquidity $0k, only 0 days old, market cap $0.04M",
-   "t": "2026-12-02T15:00:27+00:00"
+   "t": "2026-12-02T15:15:23+00:00"
   },
   "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": {
    "symbol": "JELLYKIT",
-   "why": "liquidity $71k, only 0 days old, market cap $0.78M",
-   "t": "2026-12-02T15:00:27+00:00"
+   "why": "liquidity $72k, only 0 days old, market cap $0.79M",
+   "t": "2026-12-02T15:15:23+00:00"
   },
   "GkjQr7DuvUpWo3kJ4RQDPWaULh5iUzf37Hxz3VTkXNmy": {
    "symbol": "OBVIOUS",
    "why": "liquidity $0k, only 0 days old, market cap $0.02M",
-   "t": "2026-12-02T15:00:27+00:00"
+   "t": "2026-12-02T15:15:23+00:00"
   },
   "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": {
    "symbol": "CATBOY",
-   "why": "liquidity $109k, only 1 days old",
-   "t": "2026-12-02T15:00:27+00:00"
+   "why": "liquidity $108k, only 1 days old",
+   "t": "2026-12-02T15:15:23+00:00"
   }
  },
  "last_prune_day": "2026-12-02"
